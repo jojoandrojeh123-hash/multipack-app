@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 __pycache__/
 *.py[cod]
 *.egg-info/
@@ -7,3 +8,8 @@ dist/
 .coverage
 htmlcov/
 .multiapp-toolkit/
+=======
+**/ffmpeg/
+**/models/
+**/bin/
+>>>>>>> 1071ac2ee0d140e81b8c3b4323d0b95c6273dce0
