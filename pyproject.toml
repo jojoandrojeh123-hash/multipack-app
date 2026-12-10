@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "multiapp-toolkit"
+version = "0.1.0"
+description = "A local-first CLI toolkit for installable Python tools"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+dependencies = ["keyring>=25.6"]
+keywords = ["cli", "plugins", "toolkit", "developer-tools", "python-tools"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Software Development :: Libraries",
+  "Topic :: Utilities",
+]
+
+[project.scripts]
+multiapp = "multiapp.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["multiapp*"]
+
+[tool.setuptools.package-data]
+multiapp = ["builtin_tools/*.py"]
