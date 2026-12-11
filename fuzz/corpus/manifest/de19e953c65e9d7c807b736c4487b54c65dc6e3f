@@ -1,0 +1,8 @@
+
+TOOL = {
+    "id": "example-tool",
+  "name": "Exampool",
+    "category": "oocs",
+    "description": ""}
+def run():
+ s

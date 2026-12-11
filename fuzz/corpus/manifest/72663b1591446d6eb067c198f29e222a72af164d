@@ -1,0 +1,8 @@
+
+TOOL = {
+    "id": "examtool",    "name": "Example ool",
+    "category": "ai-tools", "description": "A sating."
+}
+
+def run():
+    pass
